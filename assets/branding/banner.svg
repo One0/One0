@@ -1,0 +1,131 @@
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="1200"
+     height="360"
+     viewBox="0 0 1000 300"
+     role="img"
+     aria-labelledby="title description">
+
+    <title id="title">OneZero Developer Banner</title>
+    <desc id="description">
+        AI and Software Engineering.
+        Build intelligently. Engineer securely.
+    </desc>
+
+    <defs>
+        <!-- Subtle technical background grid -->
+        <pattern id="grid"
+                 width="32"
+                 height="32"
+                 patternUnits="userSpaceOnUse">
+            <path d="M32 0H0V32"
+                  fill="none"
+                  stroke="#64748B"
+                  stroke-opacity=".10"/>
+        </pattern>
+
+        <radialGradient id="glow">
+            <stop offset="0%"
+                  stop-color="#7C3AED"
+                  stop-opacity=".17"/>
+            <stop offset="100%"
+                  stop-color="#090E17"
+                  stop-opacity="0"/>
+        </radialGradient>
+    </defs>
+
+    <!-- Background -->
+    <rect width="1000"
+          height="300"
+          rx="16"
+          fill="#090E17"/>
+
+    <rect width="1000"
+          height="300"
+          rx="16"
+          fill="url(#grid)"/>
+
+    <ellipse cx="500"
+             cy="150"
+             rx="430"
+             ry="150"
+             fill="url(#glow)"/>
+
+    <!-- Neural network visual motif -->
+    <g fill="none"
+       stroke="#64748B"
+       stroke-opacity=".4"
+       stroke-width="1.5">
+        <path d="M0 55L80 90L155 35L215 120L95 185L25 245L180 280L215 120"/>
+        <path d="M1000 55L920 90L845 35L785 120L905 185L975 245L820 280L785 120"/>
+    </g>
+
+    <g fill="#22D3EE" fill-opacity=".8">
+        <circle cx="80" cy="90" r="4"/>
+        <circle cx="155" cy="35" r="4"/>
+        <circle cx="215" cy="120" r="4"/>
+        <circle cx="95" cy="185" r="4"/>
+        <circle cx="25" cy="245" r="4"/>
+        <circle cx="180" cy="280" r="4"/>
+
+        <circle cx="920" cy="90" r="4"/>
+        <circle cx="845" cy="35" r="4"/>
+        <circle cx="785" cy="120" r="4"/>
+        <circle cx="905" cy="185" r="4"/>
+        <circle cx="975" cy="245" r="4"/>
+        <circle cx="820" cy="280" r="4"/>
+    </g>
+
+    <!-- Outer border -->
+    <rect x="1"
+          y="1"
+          width="998"
+          height="298"
+          rx="16"
+          stroke="#334155"
+          stroke-width="2"
+          fill="none"/>
+
+    <!-- Brand typography -->
+    <g font-family="Arial, Helvetica, sans-serif"
+       text-anchor="middle">
+
+        <text x="500"
+              y="54"
+              font-size="14"
+              letter-spacing="5"
+              fill="#94A3B8">
+            DEVELOPER WORKSPACE / ONE0
+        </text>
+
+        <text x="500"
+              y="139"
+              font-size="76"
+              font-weight="700"
+              letter-spacing="5"
+              fill="#F1F5F9">ONE<tspan fill="#A78BFA">ZERO</tspan></text>
+
+        <text x="500"
+              y="174"
+              font-size="20"
+              letter-spacing="4"
+              fill="#22D3EE">AI &amp; SOFTWARE ENGINEERING</text>
+
+        <path d="M330 195H670"
+              stroke="#334155"/>
+
+        <text x="500"
+              y="226"
+              font-size="21"
+              fill="#E2E8F0">
+            Build intelligently. Engineer securely.
+        </text>
+
+        <text x="500"
+              y="269"
+              font-size="12"
+              letter-spacing="3"
+              fill="#94A3B8">
+            ARTIFICIAL INTELLIGENCE / CYBERSECURITY / DEVELOPER TOOLS
+        </text>
+    </g>
+</svg>
