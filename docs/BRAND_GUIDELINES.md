@@ -1,4 +1,3 @@
-
 # OneZero — Brand Guidelines
 
 Version: 1.0.0
@@ -81,4 +80,3 @@ not substitute for it.
 
 Project status, technical achievements, and professional
 claims must remain accurate and verifiable.
-

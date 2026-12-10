@@ -1,11 +1,14 @@
-
 <div align="center">
 
 <img src="./assets/branding/banner.svg"
      width="100%"
      alt="OneZero — AI and Software Engineering" />
 
-<br />
+</div>
+
+# OneZero — AI & Software Engineering
+
+<div align="center">
 
 [![GitHub](https://img.shields.io/badge/GitHub-One0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/One0)
 ![Focus](https://img.shields.io/badge/Focus-Agentic_AI-A78BFA?style=for-the-badge)

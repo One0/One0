@@ -1,4 +1,3 @@
-
 # Changelog
 
 All notable changes to the OneZero developer profile
@@ -7,6 +6,8 @@ will be documented in this file.
 The format is based on Keep a Changelog.
 
 ## [Unreleased]
+
+## [2.0.0] - 2026-12-10
 
 ### Added
 
@@ -35,4 +36,3 @@ The format is based on Keep a Changelog.
 - AgentForge project introduction.
 - Engineering principles.
 - Open source collaboration statement.
-
