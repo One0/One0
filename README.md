@@ -1,99 +1,191 @@
-# Hi, I'm OneZero 👋
 
-### AI & Software Engineering | Cybersecurity | Developer Tools
+<div align="center">
+
+<img src="./assets/branding/banner.svg"
+     width="100%"
+     alt="OneZero — AI and Software Engineering" />
+
+<br />
+
+[![GitHub](https://img.shields.io/badge/GitHub-One0-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/One0)
+![Focus](https://img.shields.io/badge/Focus-Agentic_AI-A78BFA?style=for-the-badge)
+![Security](https://img.shields.io/badge/Principle-Secure_by_Design-22D3EE?style=for-the-badge)
+
+</div>
+
+## 01 / About Me
+
+I'm **OneZero**, a developer and technology enthusiast
+exploring the intersection of artificial intelligence,
+cybersecurity, software engineering, and developer productivity.
+
+My goal is to turn complex ideas into practical,
+maintainable, secure, and thoughtfully designed software.
+
+I'm currently developing my engineering skills through
+hands-on projects, open source development, and practical
+experimentation with AI-powered systems.
 
 > Build intelligently. Engineer securely.
 
-I'm a technology enthusiast and developer focused on artificial intelligence, secure software engineering, developer productivity, and practical automation.
+## 02 / Featured Project
 
-I enjoy exploring complex technical problems and turning ideas into structured, testable, and maintainable software.
+<div align="center">
 
-## 🚀 Currently Building
+<img src="./assets/projects/agentforge.svg"
+     width="100%"
+     alt="AgentForge — planned multi-agent engineering platform" />
+
+</div>
 
 ### AgentForge
 
 **A local-first, multi-agent software engineering platform.**
 
-AgentForge is an early-stage project exploring how specialized AI agents can collaborate to design, implement, test, and review software under human supervision.
+AgentForge explores how specialized AI agents can collaborate
+to design, implement, test, and review software under
+human supervision.
 
-The project focuses on:
+The project aims to combine intelligent automation
+with transparent and verifiable engineering practices.
 
-- Multi-agent orchestration
-- Local and cloud AI models
-- Secure code execution
-- Human-in-the-loop workflows
-- Transparent engineering processes
-- AI evaluations and observability
-- Developer-friendly web and CLI interfaces
+| Area | Planned Capability |
+| :--- | :--- |
+| Intelligence | Local and cloud AI models |
+| Orchestration | Specialized multi-agent workflows |
+| Engineering | Code generation and verification |
+| Security | Isolated execution and permission controls |
+| Observability | Execution traces and AI evaluations |
+| Interface | Web application and developer CLI |
+| Governance | Human approval workflows |
 
-**Status:** Product discovery and development environment setup.
+**Current status:** Product discovery and development
+environment setup.
 
-## 🧠 Engineering Focus
+**Planned architecture:** Python, FastAPI, TypeScript,
+Next.js, React, MySQL, and Docker.
 
-| Area | Interests |
-|---|---|
-| Artificial Intelligence | LLMs, AI agents, multi-agent systems, local AI |
-| Software Engineering | Architecture, design patterns, testing, maintainability |
-| Cybersecurity | Application security, secure AI, security automation |
-| Backend Development | Python, APIs, databases, asynchronous programming |
-| Frontend Development | TypeScript, React, Next.js |
-| Developer Infrastructure | Docker, Git, GitHub Actions, CI/CD |
+The platform is under development. The capabilities
+described above represent the product roadmap,
+not completed functionality.
 
-## 🛠️ Technology Stack
+## 03 / Engineering Focus
 
-### Languages
+| Domain | Areas of Interest |
+| :--- | :--- |
+| Artificial Intelligence | LLMs, AI agents, local inference, orchestration |
+| Cybersecurity | Application security, secure AI, threat modeling |
+| Software Engineering | Architecture, design patterns, testing |
+| Backend Engineering | Python, FastAPI, SQL, asynchronous programming |
+| Frontend Engineering | TypeScript, React, Next.js |
+| Developer Infrastructure | Docker, Git, CI/CD, automation |
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
+## 04 / Technology Stack
+
+Technologies I work with, explore, or actively learn
+through practical software engineering projects.
+
+### Programming Languages
+
+![Python](https://img.shields.io/badge/Python-090E17?style=for-the-badge&logo=python&logoColor=3776AB)
+![TypeScript](https://img.shields.io/badge/TypeScript-090E17?style=for-the-badge&logo=typescript&logoColor=3178C6)
+![JavaScript](https://img.shields.io/badge/JavaScript-090E17?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
+![Swift](https://img.shields.io/badge/Swift-090E17?style=for-the-badge&logo=swift&logoColor=F05138)
+![SQL](https://img.shields.io/badge/SQL-090E17?style=for-the-badge&logo=mysql&logoColor=4479A1)
 
 ### Frameworks & Libraries
 
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-090E17?style=for-the-badge&logo=fastapi&logoColor=009688)
+![Next.js](https://img.shields.io/badge/Next.js-090E17?style=for-the-badge&logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-090E17?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-090E17?style=for-the-badge&logo=tailwindcss&logoColor=06B6D4)
+![Pytest](https://img.shields.io/badge/Pytest-090E17?style=for-the-badge&logo=pytest&logoColor=0A9EDC)
 
-### Infrastructure & Tools
+### Artificial Intelligence
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![macOS](https://img.shields.io/badge/macOS-000000?style=flat-square&logo=apple&logoColor=white)
+![LLMs](https://img.shields.io/badge/Large_Language_Models-090E17?style=for-the-badge&logoColor=A78BFA)
+![AI Agents](https://img.shields.io/badge/AI_Agents-090E17?style=for-the-badge&logoColor=A78BFA)
+![Local AI](https://img.shields.io/badge/Local_AI-090E17?style=for-the-badge)
+![LM Studio](https://img.shields.io/badge/LM_Studio-090E17?style=for-the-badge)
 
-These are technologies I work with, explore, or actively learn through hands-on projects.
+### Infrastructure & Development Tools
 
-## 🔬 Currently Exploring
+![MySQL](https://img.shields.io/badge/MySQL-090E17?style=for-the-badge&logo=mysql&logoColor=4479A1)
+![Docker](https://img.shields.io/badge/Docker-090E17?style=for-the-badge&logo=docker&logoColor=2496ED)
+![Git](https://img.shields.io/badge/Git-090E17?style=for-the-badge&logo=git&logoColor=F05032)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-090E17?style=for-the-badge&logo=githubactions&logoColor=2088FF)
+![macOS](https://img.shields.io/badge/macOS-090E17?style=for-the-badge&logo=apple&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-090E17?style=for-the-badge&logo=linux&logoColor=FCC624)
+
+## 05 / Engineering Journey
+
+I'm building AgentForge as part of a structured
+software engineering journey — from product discovery
+to architecture, implementation, testing, security,
+deployment, and open source maintenance.
+
+| Milestone | Status |
+| :--- | :--- |
+| Development environment | Audited |
+| SSH authentication | Verified |
+| Cryptographic commit signing | Verified |
+| Professional GitHub presence | Established |
+| Python project foundation | Planned |
+| Product requirements | Planned |
+| Application architecture | Planned |
+| Multi-agent execution engine | Planned |
+| Web application and CLI | Planned |
+| Open source release | Planned |
+
+## 06 / Engineering Principles
+
+```text
+01. Solve meaningful problems.
+02. Keep architecture simple and intentional.
+03. Treat security as a fundamental requirement.
+04. Prefer reproducible evidence over assumptions.
+05. Write readable and maintainable code.
+06. Test behavior, not just implementation.
+07. Document important engineering decisions.
+08. Learn through practical experimentation.
+09. Respect user privacy and data ownership.
+10. Improve continuously.
+```
+
+## 07 / Currently Exploring
 
 - Agentic Software Engineering
 - Multi-Agent System Architecture
 - Local Large Language Models
+- Hybrid AI Infrastructure
 - Secure AI Tool Execution
-- AI-Powered Developer Automation
-- Software Architecture and Design Patterns
+- Human-in-the-loop AI Systems
+- AI Evaluations and Observability
+- Developer Productivity Automation
 - Open Source Project Maintenance
 
-## ⚙️ Engineering Principles
+## 08 / Open Source & Collaboration
 
-- Build software that solves real problems.
-- Keep architecture simple and intentional.
-- Treat security as a fundamental requirement.
-- Prefer reproducible results over assumptions.
-- Write readable and maintainable code.
-- Learn through practical experimentation.
-- Document decisions and share knowledge.
+I'm interested in collaborating on meaningful projects
+involving artificial intelligence, cybersecurity,
+developer tooling, and software engineering.
 
-## 🤝 Open Source & Collaboration
+I value practical experimentation, constructive feedback,
+transparent development, and knowledge sharing.
 
-I'm interested in collaborating on projects involving AI, cybersecurity, software engineering, developer tooling, and automation.
+Explore my public repositories to learn more about
+my ongoing engineering journey.
 
-I believe the best way to learn is to build, experiment, exchange ideas, and contribute to meaningful projects.
-
-Feel free to explore my repositories and share constructive feedback.
+[View my repositories](https://github.com/One0?tab=repositories)
+ ·
+[GitHub achievements](https://github.com/One0?tab=achievements)
 
 ---
 
-**OneZero — Always learning. Always building.**
+<div align="center">
+
+<img src="./assets/branding/footer.svg"
+     width="100%"
+     alt="OneZero — Always learning. Always building." />
+
+</div>
